@@ -31,6 +31,6 @@ A C++ Bank Management System developed as a team project for the Object-Oriented
 ## Academic Project
 Faculty of Computers & Information and Artificial Intelligence  
 Cairo National University
-under the supervision of:
-Dr. Sabah Sayed
-Eng. Aya Tarek 
+-under the supervision of:
+-Dr. Sabah Sayed
+-Eng. Aya Tarek 
